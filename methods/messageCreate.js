@@ -11,9 +11,9 @@ async function messageCreate(message) {
   const time = message.createdTimestamp;
   const xp = Math.min(message.content.length, 30);
   let total_xp = 0;
-  let id = "nextval('users_id_seq'::regclass)";
+  let id = "NULL";
   const data = await pool.query(
-    `SELECT * FROM public.users WHERE userid = '${author}' and guild = ${guild}`
+    `SELECT * FROM users WHERE userid = '${author}' and guild = ${guild}`
   );
   if (data.rows.length == 0) {
     total_xp = xp;
@@ -26,7 +26,7 @@ async function messageCreate(message) {
   }
 
   pool.query(
-    `INSERT INTO public.users (id, userid, xp, last_message, guild) VALUES(${id}, '${author}', ${total_xp}, ${time}, ${guild}) ON CONFLICT (id) DO UPDATE SET xp=${total_xp}, last_message=${time}`
+    `INSERT INTO users (id, userid, xp, last_message, guild) VALUES(${id}, '${author}', ${total_xp}, ${time}, ${guild}) ON CONFLICT (id) DO UPDATE SET xp=${total_xp}, last_message=${time}`
   );
 
   const rol_query = await pool.query(

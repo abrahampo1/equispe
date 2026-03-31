@@ -8,9 +8,7 @@ module.exports = function setRole(command) {
 
 
   if (role) {
-    pool.query(`INSERT INTO public.roles(
-        roleid, xp, guild)
-        VALUES (${role.id}, ${xp.value}, ${role.guild.id}) ON CONFLICT (roleid) DO UPDATE SET xp=${xp.value};`);
+    pool.query(`INSERT INTO roles(roleid, xp, guild) VALUES (${role.id}, ${xp.value}, ${role.guild.id}) ON CONFLICT (roleid) DO UPDATE SET xp=${xp.value};`);
     command.reply({ content: `The amount of XP needed for <@&${role.id}> has been set to **${xp.value}**`, flags: MessageFlags.Ephemeral });
   }else{
     command.reply({ content: `The Role ID doesn't exists on this server`, flags: MessageFlags.Ephemeral });
