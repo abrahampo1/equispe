@@ -6,11 +6,11 @@
 <p>Dead-simple discord XP bot</p>
 
 <img src="https://img.shields.io/badge/Maintained-Yes-indigo" />
-<img src=https://img.shields.io/github/forks/Team-Lypus/Equispe.svg />
-<img src=https://img.shields.io/github/stars/Team-Lypus/Equispe.svg />
-<img src=https://img.shields.io/github/issues/Team-Lypus/Equispe />
-<img src=https://img.shields.io/github/last-commit/Team-Lypus/Equispe />
-<h4> <a href=https://discord.com/api/oauth2/authorize?client_id=1115770394096455712&permissions=268438528&scope=bot>Add to your server</a> <span> · </span> <a href="https://github.com/Team-Lypus/Equispe/blob/master/README.md"> Documentation </a> <span> · </span> <a href="https://github.com/Team-Lypus/Equispe/issues"> Report Bug </a> <span> · </span> <a href="https://github.com/Team-Lypus/Equispe/issues"> Request Feature </a> </h4>
+<img src=https://img.shields.io/github/forks/abrahampo1/Equispe.svg />
+<img src=https://img.shields.io/github/stars/abrahampo1/Equispe.svg />
+<img src=https://img.shields.io/github/issues/abrahampo1/Equispe />
+<img src=https://img.shields.io/github/last-commit/abrahampo1/Equispe />
+<h4> <a href=https://discord.com/api/oauth2/authorize?client_id=1115770394096455712&permissions=268438528&scope=bot>Add to your server</a> <span> · </span> <a href="https://github.com/abrahampo1/Equispe/blob/master/README.md"> Documentation </a> <span> · </span> <a href="https://github.com/abrahampo1/Equispe/issues"> Report Bug </a> <span> · </span> <a href="https://github.com/abrahampo1/Equispe/issues"> Request Feature </a> </h4>
 
 
 </div>
@@ -62,7 +62,7 @@ To run this project, you will need to add the following environment variables to
 Clone the project
 
 ```bash
-https://github.com/Team-Lypus/Equispe
+https://github.com/abrahampo1/Equispe
 ```
 Go to the project directory
 ```bash
@@ -82,6 +82,6 @@ docker-compose up -d
 
 ## :wave: Contributing
 
-<a href="https://github.com/Team-Lypus/Equispe/graphs/contributors"> </a>
+<a href="https://github.com/abrahampo1/Equispe/graphs/contributors"> </a>
 
 Contributions are always welcome!
